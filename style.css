@@ -1,0 +1,17 @@
+img {
+    width: 200px;
+} 
+body {
+    text-align: center;
+    font-family: "Ariel";
+    font-size: normal;
+    background: white;
+    color: black;
+    
+}
+.greeting {
+    font-size: 20px;
+}
+#headertypeshi {
+    font-size: 30px;
+}
